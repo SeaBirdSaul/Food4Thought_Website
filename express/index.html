@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<title>Food For Thought</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+body {font-family: "Lato", sans-serif}
+.mySlides {display: none}
+</style>
+<body>
+
+    <!-- Navbar -->
+    <div class="w3-top">
+    <div class="w3-bar w3-green w3-card">
+        <a class="w3-bar-item w3-button w3-padding-large w3-hide-medium w3-hide-large w3-right" href="javascript:void(0)" onclick="myFunction()" title="Toggle Navigation Menu"><i class="fa fa-bars"></i></a>
+        <a href="#" class="w3-bar-item w3-button w3-padding-large">HOME</a>
+        <a href="#aboutus" class="w3-bar-item w3-button w3-padding-large w3-hide-small">ABOUT US</a>
+        <a href="#goals" class="w3-bar-item w3-button w3-padding-large w3-hide-small">GOALS</a>
+        <a href="#problem" class="w3-bar-item w3-button w3-padding-large w3-hide-small">PROBLEM</a>
+        <a href="#solution" class="w3-bar-item w3-button w3-padding-large w3-hide-small">SOLUTION</a>
+        <a href="#plant" class="w3-bar-item w3-button w3-padding-large w3-hide-small">PLANTING</a>
+    </div>
+    </div>
+
+    <!-- Navbar on small screens (remove the onclick attribute if you want the navbar to always show on top of the content when clicking on the links) -->
+    <div id="navDemo" class="w3-bar-block w3-black w3-hide w3-hide-large w3-hide-medium w3-top" style="margin-top:46px">
+    <a href="#aboutus" class="w3-bar-item w3-button w3-padding-large" onclick="myFunction()">ABOUT US</a>
+    <a href="#goals" class="w3-bar-item w3-button w3-padding-large" onclick="myFunction()">GOALS</a>
+    <a href="#problem" class="w3-bar-item w3-button w3-padding-large" onclick="myFunction()">PROBLEM</a>
+    <a href="#solution" class="w3-bar-item w3-button w3-padding-large" onclick="myFunction()">SOLUTION</a>
+    <a href="#plant" class="w3-bar-item w3-button w3-padding-large" onclick="myFunction()">PLANTING</a>
+    </div>
+
+    <!-- Page content -->
+    <div class="w3-content" style="max-width:2000px;margin-top:46px">
+
+    <!-- Automatic Slideshow Images -->
+    <div class="w3-display-container w3-center">
+        <img src="Logo.jpeg" style="width:100%">
+        <div class="w3-display-bottommiddle w3-container w3-text-white w3-padding-32 w3-hide-small">  
+        </div>
+    </div>
+
+    <!-- The Band Section -->
+    <div class="w3-container w3-content w3-center w3-padding-64" style="max-width:800px" id="aboutus">
+        <h2 class="w3-wide">Who We Are</h2>
+        <p class="w3-opacity"><i>Food For Thouhgt</i></p>
+        <p class="w3-justify">We are Food for Thought, a programme of food production and redistribution. We have two fundamental objectives: educate young people about sustainable food production and redistribute produce to disadvantaged families across Ireland. We are an inter-disciplinary team with a shared vision for a more sustainable future. Starting at the grassroots level of childhood education, we aim to empower young people to commit to sustainable practices while simultaneous helping disadvantaged individuals that are in need </p>
+        <div class="w3-row w3-padding-32">
+            <div class="w3-third">
+                <p>Daisy</p>
+                <img src="Daisy.jpeg" class="w3-round w3-margin-bottom" alt="Random Name" style="width:60%">
+                <p>Hi! I’m Daisy, in charge of all things politics and policy related. I make sure that the Food for Thought program is in line with educational guidelines from the Department of Education. I constantly reflect on our company policies, making sure that our service users have the best possible experience. In my free time, I love going for a long beach walk and even a cold swim!</p>
+            </div>
+            <div class="w3-third">
+                <p>Donnacha</p>
+                <img src="Donnacha.jpeg" class="w3-round w3-margin-bottom" alt="Random Name" style="width:60%">
+                <p>Hi, I am Donnacha, and I am in charge of the teacher booklet which provides the guidlines for the teachers to educate their students on the relevant topics. My background in geography and sociology meant I was most suited to create the booklet on key areas like climate change, sustainability and social equality.</p>
+            </div>
+            <div class="w3-third">
+                <p>Ronan</p>
+                <img src="Ronan.jpeg" class="w3-round" alt="Random Name" style="width:60%">
+                <p><br>Hi, I’m Ronan and I am responsible for the seed packets and deciding what seeds would be most affective to plant in schools. I aldo made the tutorial video which will be shown in the schools. As well as this I was in charge of managing the distribution of the production!</p>
+            </div>
+        </div>
+        <div class="w3-row w3-padding-32">
+            <div class="w3-third">
+                <p>Arijita</p>
+                <img src="Arijita.jpeg" class="w3-round w3-margin-bottom" alt="Random Name" style="width:60%">
+                <p>Hi, I’m Arijita and I worked on engineering and designing the seed packets. Being an engineering student, I was equipped with the right approach on building sustainable and easy to use products that solve our problem!</p>
+            </div>
+            <div class="w3-third">
+                <p>Eoghan</p>
+                <img src="Eoghan.jpeg" class="w3-round w3-margin-bottom" alt="Random Name" style="width:80%">
+                <p>Hi! I'm Eoghan and I was in charge of developing the website. I make sure that all the information that someone would need on Food for Thought is easily accessible and freely provided. I am constantly updating the website when something new happens or when there is more to offer.</p>
+            </div>
+            <div class="w3-third">
+                <p>Josh</p>
+                <img src="Josh.jpeg" class="w3-round" alt="Random Name" style="width:60%">
+                <p><br>Hi, I’m Josh and I was in charge of the finances. I worked on the budgeting for the Charity and estimated cost for running the operation. I took this section on due to my passion and history of organising businesses which assisted me greatly when completing the budget</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- The Tour Section -->
+    <div class="w3-green" id="goals">
+        <div class="w3-container w3-content w3-padding-64" style="max-width:800px">
+        <h2 class="w3-wide w3-center">THE SDGS</h2>
+        <p class="w3-justify">The United Nation Sustainable Development Goals is a framework to set out key things to achieve to create a better, more sustainable planet. Food for Thought works directly under this framework by combatting four major goals: Reduced Inequalities (10), Climate Action (13), Zero Hunger (2) and Sustainable Cities and Communities (11). Mass production of produce which includes plastic packaging has resulted in a period of overconsumption, where there is much food waste even though so many are struggling to access sufficient nutrients.</p>
+        <p class="w3-justify">All of these goals are inextricably linked, so we are approaching them all head on! The small island or Ireland is not insignificant in our united approach to achieve these goals. Every small impact makes a difference! </p>
+
+        <div class="w3-row-padding w3-padding-32" style="margin:0 -16px">
+            <div class="w3-third w3-margin-bottom">
+            <img src="ReducedInequalities.png" alt="New York" style="width:100%" class="w3-hover-opacity">
+            <div class="w3-container w3-white">
+                <p><b>Reduced Inequalities</b></p>
+                <p>Reduce inequality within and among countries</p>
+                <button class="w3-button w3-black w3-margin-bottom" onclick="window.location.href = 'https://sdgs.un.org/goals/goal10'">More Info</button>
+            </div>
+            </div>
+            <div class="w3-third w3-margin-bottom">
+            <img src="ClimateAction.png" alt="Paris" style="width:100%" class="w3-hover-opacity">
+            <div class="w3-container w3-white">
+                <p><b>Climate Action</b></p>
+                <p>Take urgent action to combat climate change and its impacts</p>
+                <button class="w3-button w3-black w3-margin-bottom" onclick="window.location.href = 'https://sdgs.un.org/goals/goal13'">More Info</button>
+            </div>
+            </div>
+            <div class="w3-third w3-margin-bottom">
+            <img src="ZeroHunger.png" alt="San Francisco" style="width:100%" class="w3-hover-opacity">
+            <div class="w3-container w3-white">
+                <p><b>Zero Hunger</b></p>
+                <p>End hunger, achieve food security and improved nutrition and promote sustainable agriculture</p>
+                <button class="w3-button w3-black w3-margin-bottom" onclick="window.location.href = 'https://sdgs.un.org/goals/goal2'">More Info</button>
+            </div>
+            </div>
+            <div class="w3-third w3-margin-bottom">
+            <img src="SusCitiesComs.png" alt="San Francisco" style="width:100%" class="w3-hover-opacity">
+            <div class="w3-container w3-white">
+                <p><b>Sustainable Cities and Communities</b></p>
+                <p>Make cities and human settlements inclusive, safe, resilient and sustainable</p>
+                <button class="w3-button w3-black w3-margin-bottom" onclick="window.location.href = 'https://sdgs.un.org/goals/goal11'">More Info</button>
+            </div>
+            </div>
+        </div>
+        </div>
+    </div>
+
+    <!-- The Problem Section -->
+    <div class="w3-container w3-content w3-padding-64" style="max-width:800px" id="problem">
+        <h2 class="w3-wide w3-center">PROBLEM</h2>
+        <p class="w3-opacity w3-center"><i>A Brief Description of the Problem</i></p>
+        <p class="w3-justify">There are two major issues that Food for Thought aims to combat: environmental degradation and hunger inequality. The current ecological status of our globe is detrimental. We are heading for environmental catastrophe is changes are not implemented. From the most recent progress update on SDG 13 Climate Action, it was stated that “The year 2023 broke every single climate indicator and was the warmest on record”. We need to effect change so that future generations can experience the environmental wealth that our world has to offer.</p>
+        <p class="w3-justify">On perhaps a more social level, global inequalities are also on the incline, not just internationally but also on a national level. In 2023 within Ireland, just under 10% of the population were ascribed the category of being in food poverty. 19% of parents stated that they felt they could not supply their children with sufficient amounts of food, meaning they had to cut down spending on other items such as clothing, toys or even heating (Barnados, 2023).</p>
+        <p class="w3-justify">These issues need our attention. But it isn’t all doom and gloom! We are providing solutions. At Food for Thought, we recognize that tackling these issues cannot occur in isolation if we want to create long lasting change. We are combining the power of education and solutions through our plant production and redistribution initiative.</p>
+        </div>
+    </div>
+    <!-- The Solution Section -->
+    <div class="w3-green" id="solution">
+        <div class="w3-container w3-content w3-padding-64" style="max-width:800px">
+            <h2 class="w3-wide w3-center">OUR SOLUTION</h2>
+            <p class="w3-opacity w3-center"><i>What We Are Going To Do About It</i></p>
+            <p class="w3-justify">So how does Food for Thought actually work? We are the hub that provides everything your school/organization needs to take part in this program. We provide compositable plant pots, soil, and seeds. Videos of ‘how to’ are available on our page and you can contact us at any time for guidance! </p>
+            <p class="w3-justify">Once the seedlings are on their way and growing, we would love to have some updates! Tag us in your social media posts or send them to us directly. Each vegetable needs different amounts of time within their pots, so please see our veggie guide on how long seeds should be left before planting in the ground! When they are ready, find a grassy patch that you can use and get digging! If you would like some guidance on this please contact us, we are happy to help! Pour team will contact you with check-ins, and when your produce is ready, we will organize a collection date. Before you know it, we will be collecting your produce in our vans and taking it to the Food for Thought headquarters.</p>
+            <p class="w3-justify">What happens next? We then sort through all the produce, separating them into food parcels for disadvantaged families. Once ready we distribute them all over Ireland! Want to see where your produce goes? Give our Instagram a follow and stay tuned with all of the updates.</p>
+        </div>
+    </div>
+    <!-- The Booklet Section -->
+    <div class="w3-container w3-content w3-padding-64"style="max-width:800px" id="plant">
+        <h2 class="w3-wide w3-center">THE BOOK</h2>
+        <p class="w3-opacity w3-center"><i>A teachers guide on how to grow plants</i></p>   
+        <p class="w3-justify">We have made a comprehensive book designed to with teachers in mind. The book is designed to help inform their class about growing and starting their own guardens no matter the location. Covering everything from how to plant in the grownd to how to have a little farm in an unrban setting, this book will have it all.</p><br>
+        <p class="w3-justift">Using a combination of colourful images and differing font colours we guide both teachers and students on a jounrey of learning. Each week the class will recieve a booklet with all the information they need to guide their learning experience. From the basics of "What is a plant?" in Week 1 to showing how even a small class can give back to their communties in Week 5.</p>
+        <a href="https://drive.google.com/drive/folders/1yXpSo6hbF0KGdHwz7AdWAHllnVR-sKT_?usp=sharing" target="_blank" style="width:100%;display:block;text-align:center;padding:.5em;background-color:green;color:#fff;border-radius:4px;box-shadow:0 4px 6px rgba(50,50,93,.11), 0 1px 3px rgba(0,0,0,.08);text-decoration:none">Click here for Booklet</a>
+
+
+    </div>
+    <!-- The Plant Section -->
+    <div class="w3-green">
+        <div class="w3-container w3-content w3-padding-64"style="max-width:800px" id="plant">
+            <h2 class="w3-wide w3-center">HOW TO PLANT</h2>
+            <p class="w3-opacity w3-center"><i>A video guide to help you start!</i></p>   
+            <p class="w3-justify">We at Food for Thought have created a step by step video in order to help you get started. With teachers in mind, this video is designed to be showed to a class of students. </p><br>
+            <iframe width="840" height="630" src="https://www.youtube.com/embed/bOsXXH7MRaQ?si=lJ-Yo4GZgI_L-Hdu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    </div>
+    
+
+    <!-- End Page Content -->
+    </div>
+
+    <!-- Image of location/map -->
+    <img src="Garden.jpeg" class="w3-image w3-greyscale-min" style="width:100%">
+
+    <!-- Footer -->
+    <footer class="w3-container w3-padding-64 w3-center w3-opacity w3-light-grey w3-xlarge">
+    <button onclick="window.location.href='https://www.instagram.com/foodforthought_tcd?igsh=MXU2ZW5kc3pzNnV3dw=='"> <!--If you are reading this then this link does now work for me, try copying it and opening it on your phone-->
+        <i class="fa fa-instagram w3-hover-opacity"></i>
+    </button>
+    <script>
+    // Automatic Slideshow - change image every 4 seconds
+    var myIndex = 0;
+    carousel();
+
+    function carousel() {
+    var i;
+    var x = document.getElementsByClassName("mySlides");
+    for (i = 0; i < x.length; i++) {
+        x[i].style.display = "none";  
+    }
+    myIndex++;
+    if (myIndex > x.length) {myIndex = 1}    
+    x[myIndex-1].style.display = "block";  
+    setTimeout(carousel, 4000);    
+    }
+
+    // Used to toggle the menu on small screens when clicking on the menu button
+    function myFunction() {
+    var x = document.getElementById("navDemo");
+    if (x.className.indexOf("w3-show") == -1) {
+        x.className += " w3-show";
+    } else { 
+        x.className = x.className.replace(" w3-show", "");
+    }
+    }
+
+    // When the user clicks anywhere outside of the modal, close it
+    var modal = document.getElementById('ticketModal');
+    window.onclick = function(event) {
+    if (event.target == modal) {
+        modal.style.display = "none";
+    }
+    }
+    </script>
+
+    </body>
+</html>
